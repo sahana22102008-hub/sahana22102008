@@ -42,6 +42,16 @@
 ### 📫 Connect With Me
 - GitHub: https://github.com/sahana22102008
 
+- 
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sahana22102008&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sahana22102008&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=sahana22102008&theme=tokyonight)
+
+
 ---
 ⭐ *Learning every day, building step by step!*
 
