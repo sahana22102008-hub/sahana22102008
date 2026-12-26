@@ -51,8 +51,15 @@
 - Ethical Hacking Basics
 - DSA in Python
 
+
 ### 📫 Connect With Me
-- GitHub: https://github.com/sahana22102008
+
+- 💻 GitHub: [@sahana22102008](https://github.com/sahana22102008)
+- 💼 LinkedIn: [Connect with me](YOUR_LINKEDIN_PROFILE_URL)
+- 📧 Email: YOUR_EMAIL_ADDRESS
+
+---
+⭐ *Learning every day, building step by step!*
 
 - 
 ### 📊 GitHub Statistics
