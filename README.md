@@ -31,9 +31,19 @@
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 
-### 📌 Projects
-- **AroundU** – A community-based local information sharing platform.
-- **Basic Network Sniffer** – A beginner-level project exploring network traffic analysis.
+
+### 💻 My Projects
+
+#### 1. AroundU – Community Information Platform
+- A platform that helps people discover and share useful local information.
+- Explore nearby places through categories and maps.
+- Built using Java, Spring Boot, MySQL, HTML, CSS, and JavaScript.
+
+#### 2. Basic Network Sniffer
+- A beginner-level cybersecurity project focused on network traffic analysis.
+- Explores how network packets can be captured and analyzed.
+- Developed to understand basic networking concepts.
+
 
 ### 📚 Currently Learning
 - Cybersecurity Fundamentals
