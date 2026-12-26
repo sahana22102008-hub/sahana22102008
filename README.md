@@ -5,13 +5,15 @@
 
 🔐 Passionate about Cybersecurity, Programming, and Technology.
 
-### 🚀 About Me
-- 🎓 Pursuing BE Computer Science and Engineering (Cyber Security).
-- 💻 Interested in Cybersecurity and Software Development.
-- 🌱 Currently learning Cybersecurity Fundamentals and Java.
-- 🔍 Exploring Python, Web Development, and Information Security.
-- 🎯 Working towards becoming a Cybersecurity Professional.
 
+### 🚀 About Me
+
+- 🎓 Second-Year BE Computer Science and Engineering (Cyber Security) student.
+- 🔐 Passionate about Cybersecurity and Information Security.
+- 💻 Exploring programming and software development.
+- 🌱 Learning Cybersecurity Fundamentals, Network Security, and DSA in Python.
+- 🛠️ Building beginner-friendly projects to improve my technical skills.
+- 🎯 Aspiring to grow as a Cybersecurity Professional.
 
 ### 🛠️ Technologies & Tools
 
