@@ -54,7 +54,7 @@
 
 ### 📫 Connect With Me
 
-- 💻 GitHub: [@sahana22102008](https://github.com/sahana22102008)
+- 💻 GitHub: [@sahana22102008](https://github.com/sahana22102008-hub)
 - 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/sahana-b-096b5240b)
 - 📧 Email: YOUR_EMAIL_ADDRESS
 
